@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build
+frontend/.next/
+frontend/out/
+
+# Env
+.env
+.env.local
+frontend/.env.local
+contracts/.env
+
+# Foundry
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+contracts/lib/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
